@@ -1,0 +1,19 @@
+name: HereParty
+version: '${version}'
+main: com.hereparty.hereparty.HerePartyPlugin
+description: WoW-style Guild/Party system focusing on high-tier multiplayer cooperation.
+api-version: '1.21'
+author: HereParty
+depend: [HereShoppy]
+
+commands:
+  hereparty:
+    description: Main command for HereParty
+    usage: /hereparty <create|invite|accept|mail|inbox|box|rival|status>
+    permission: hereparty.use
+    aliases: [party]
+
+permissions:
+  hereparty.use:
+    description: Allows use of basic party commands
+    default: true

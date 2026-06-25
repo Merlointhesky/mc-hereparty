@@ -1,0 +1,10 @@
+rootProject.name = 'HereParty'
+
+include ':HereShoppy'
+project(':HereShoppy').projectDir = file('../HereShoppy')
+
+include ':HereAlky'
+project(':HereAlky').projectDir = file('../HereAlky')
+
+include ':HereRolePlay'
+project(':HereRolePlay').projectDir = file('../HereRolePlay')
